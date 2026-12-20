@@ -1,0 +1,117 @@
+/* This stylesheet defines the global styles and dark mode theme for the entire app */
+*{
+  box-sizing:border-box;
+}
+
+body {
+  margin: 0;
+  font-family: IBM Plex Sans Arabic, sans-serif;
+
+  background: linear-gradient(
+    to bottom,
+    #5b1f2a,
+    #7b1912
+  );
+
+  color: white;
+  padding-top: 80px;
+}
+ #root {
+  background: transparent !important;
+}
+
+body {
+  min-height: 100vh;
+}
+
+
+
+
+body.dark .region-page .dishR-card,
+body.dark .dish-page .big-card,
+body.dark .settings-page .section-card {
+  background: #262626 !important;
+  border: 1px solid rgba(255,255,255,0.08);
+  backdrop-filter: none;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+}
+
+
+body.dark .region-page .info-card,
+body.dark .region-page .recipe-card,
+body.dark .dish-page .card,
+body.dark .settings-card {
+  background: #323232 !important;
+  color: #f5f5f5 !important;
+}
+
+
+body.dark .dish-page .ingredient-box,
+body.dark .dish-page .allergen-box {
+  background: #3b3b3b !important;
+}
+
+
+body.dark .video-card,
+body.dark iframe {
+  background: #323232 !important;
+  border-radius: 15px;
+}
+
+
+body.dark iframe {
+  filter: brightness(0.9) contrast(1.1);
+}
+
+
+body.dark p {
+  color: #cfcfcf !important;
+}
+
+body.dark h1,
+body.dark h2,
+body.dark h3,
+body.dark h4 {
+  color: #ffffff !important;
+}
+
+
+body.dark .dish-info,
+body.dark .markdown {
+  color: #ddd !important;
+}
+
+body.dark .section-title {
+  color: #ffffff !important;
+}
+
+
+body.dark .audio-card {
+  background: #444 !important;
+}
+
+body.dark .audio-card:hover {
+  background: #555 !important;
+}
+
+
+body.dark .location-text strong,
+body.dark .dish-title {
+  color: #ffffff !important;
+}
+
+
+body.dark .audio-text {
+  color: #ffffff !important;
+}
+
+
+body.dark .location-text,
+body.dark .dish-name {
+  color: #ddd !important;
+}
+
+body.dark .icon-white {
+  filter: brightness(0) invert(1);
+}
+

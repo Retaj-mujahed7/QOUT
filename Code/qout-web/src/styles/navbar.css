@@ -1,0 +1,78 @@
+/* This stylesheet styles the navigation bar layout and components */
+.navbar{
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:8px 20px;
+  background:#5b1f2a;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+  z-index: 1000;
+}
+
+.app-logo{
+  color:white;
+
+}
+
+.nav-links a{
+  color:white;
+  margin-left:20px;
+  text-decoration:none;
+  font-weight:500;
+}
+
+.nav-links a:hover{
+  color:#d4a373;
+}
+
+
+.settings-icon{
+  width:24px;
+  height:24px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.settings-icon:hover{
+  transform:scale(1.1);
+}
+
+.nav-icon{
+  width:24px;
+  height:24px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.nav-icon:hover{
+  transform:scale(1.1);
+}
+
+
+.icon-box {
+  position: relative;
+  display: inline-block;
+}
+
+.tooltip {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #000;
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 12px;
+  opacity: 0;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.icon-box:hover .tooltip {
+  opacity: 1;
+}

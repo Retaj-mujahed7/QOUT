@@ -1,0 +1,41 @@
+{
+  "common": {
+    "appName": "Qout",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry"
+  },
+  "home": {
+    "takePhoto": "Take Photo",
+    "uploadPhoto": "Upload Photo",
+    "scanning": "Analyzing Dish..."
+  },
+  "detail": {
+    "ingredients": "Ingredients",
+    "allergens": "Allergens",
+    "origin": "Origin",
+    "history": "History"
+  },
+  "settings": {
+    "title": "Settings",
+    "preferences": "Preferences",
+    "changeLanguage": "Change Language",
+    "appTheme": "App Theme",
+    "others": "Others",
+    "help": "Help",
+    "language": "Language",
+    "theme": "Theme",
+    "dark": "Dark Mode",
+    "light": "Light Mode",
+    "languageChanged": "Language Changed",
+    "restartRequired": "The app will restart now to apply the new language.",
+    "restartNow": "Restart Now"
+  },
+  "dishDetails": "Dish Details",
+  "notFound": {
+    "title": "Dish not recognized",
+    "subtext": "We couldn't identify this dish\n Make sure it's well-lit or try a different angle",
+    "tryAgain": "Try Again",
+    "fromGallery": "Upload from Gallery"
+  }
+}

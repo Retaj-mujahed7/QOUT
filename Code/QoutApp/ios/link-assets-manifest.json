@@ -1,0 +1,41 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/Fonts.ts",
+      "sha1": "eefbe70828cd4fb7b7f4f1b18038b7385b79effd"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-Bold.ttf",
+      "sha1": "b078e1597dd18eca55e09876302f0032a298aaa9"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-ExtraLight.ttf",
+      "sha1": "9c35c2a4cf1cac6ee9a08cd6119cc4a093201960"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-Light.ttf",
+      "sha1": "0909a3a7925c773fee7bde493d4c4153dd6a1443"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-Medium.ttf",
+      "sha1": "94731a31703a6b2a55ccea91f697d31a08d3815a"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-Regular.ttf",
+      "sha1": "5aa63b31cd723f84bf33ee83431a9a149c01e3c8"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-SemiBold.ttf",
+      "sha1": "2094e92c0f20daaf095f3dad19845db9c3042849"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSansArabic-Thin.ttf",
+      "sha1": "d3eb60389b8de2313b517988071ae25fb66bd9fd"
+    },
+    {
+      "path": "assets/fonts/OFL.txt",
+      "sha1": "f6d106a4ddb0d602884564cf3e1c648503082142"
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+/* This stylesheet styles the dish details page layout and components */
+
+.dish-page{
+  padding:40px;
+}
+
+.dish-page .big-card{
+  background:#f3f1ef;
+  border-radius:25px;
+  padding:25px;
+  max-width:1100px;
+  margin:0 auto;
+
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+ -webkit-backdrop-filter: blur(15px);
+ border: 1px solid rgba(255, 255, 255, 0.2);
+
+}
+
+
+.dish-page .top-section{
+  display:grid;
+  grid-template-columns: 1fr 2fr;
+  gap:20px;
+  margin-bottom:20px;
+}
+
+
+.dish-page .card{
+  background:#ffffff;
+  border-radius:20px;
+  padding:20px;
+  color:#5b1f2a;
+  transition: 0.3s;
+}
+
+.dish-page .card:hover{
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(144, 17, 21, 0.655);
+}
+
+
+.dish-page .info-cardD{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+
+.dish-page .main-title{
+  font-size:20px;
+  font-weight:600;
+  margin-bottom:15px;
+}
+
+
+.dish-page .location-text{
+  font-size:14px;
+  color:#777;
+  margin-bottom:10px;
+}
+
+
+.dish-page  .location-text strong{
+  display:block;
+  font-size:16px;
+  color:#7d1919;
+  font-weight:600;
+}
+
+
+.dish-page .info-card p{
+  line-height:1.8;
+  font-size:15px;
+  color:#444;
+}
+
+
+.dish-page .image-card{
+  flex:1;
+}
+
+.dish-page .dish-image{
+  width:100%;
+  height:320px;
+  object-fit:cover;
+  border-radius:15px;
+}
+
+
+.dish-page .bottom-section{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:20px;
+
+  grid-template-areas:
+  "ingredients allergens";
+}
+
+.dish-page .ingredients-section{
+  grid-area: ingredients;
+}
+
+.dish-page .allergens-section{
+  grid-area: allergens;
+}
+
+
+
+.dish-page .small-card{
+  min-height:200px;
+}
+
+
+.dish-page .audio-card{
+  margin-top:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#ba683f;
+  padding:15px;
+  border-radius:12px;
+  cursor:pointer;
+  transition:0.2s;
+}
+
+.dish-page .audio-card:hover{
+  background:#f0996d;
+}
+
+.dish-page .dish-name{
+  display:flex;
+  align-items:center;
+  gap:10px;
+}
+
+.dish-page .dish-icon{
+  width:28px;
+  height:28px;
+}
+
+.dish-page .sound-icon{
+  width:28px;
+  height:28px;
+}
+
+.dish-page .audio-text{
+  font-size:14px;
+  color:#5b1f2a;
+  font-weight:bold;
+
+}
+
+.dish-page .main-title{
+  font-size:22px;
+  font-weight:bold;
+  margin-bottom:10px;
+}
+
+.dish-page .section{
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+.dish-page .section-title{
+  font-size:18px;
+  margin: 0 20px;
+  font-weight:bold;
+  color:#f3f1ef;
+}
+
+
+
+.dish-page .allergens-container{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+.dish-page .allergen-box{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+
+  background:#f6f2ee;
+  border-radius:14px;
+  padding:15px;
+}
+
+
+.dish-page .allergen-icon-wrapper{
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:#ffffff;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border: 2px solid #c9bfb5;
+}
+
+
+.dish-page .allergen-icon{
+  width:20px;
+  height:20px;
+  object-fit:contain;
+}
+
+
+.dish-page .allergen-text h4{
+  margin:0;
+  font-size:14px;
+  font-weight:bold;
+  color:#3d1b1f;
+}
+
+.dish-page .allergen-text p{
+  margin:5px 0 0;
+  font-size:13px;
+  color:#777;
+  line-height:1.5;
+}
+
+
+.dish-page .small-card ul{
+  padding-left:20px;
+}
+
+
+.dish-page .ingredients-container{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+
+.dish-page .ingredient-box{
+  display:flex;
+  align-items:flex-start;
+  gap:12px;
+
+  background:#f6f2ee;
+  border-radius:14px;
+  padding:15px;
+}
+
+.dish-page .ingredient-icon-wrapper{
+  width:42px;
+  height:42px;
+
+  border-radius:10px; 
+
+  background:#ffffff;
+
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border: 2px solid #c9bfb5;
+
+  overflow:hidden; 
+}
+
+.dish-page .ingredient-icon-wrapper img{
+  width:20px;
+  height:20px;
+}
+
+
+.dish-page .ingredient-text h4{
+  margin:0;
+  font-size:14px;
+  font-weight:bold;
+  color:#3d1b1f;
+}
+
+.dish-page .ingredient-text p{
+  margin:5px 0 0;
+  font-size:13px;
+  color:#777;
+}
+
+.dish-page .ingredient-icon{
+  width:100%;
+  height:100%;
+  object-fit:cover; 
+}
+
+.loader-wrapper {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 70vh;
+}

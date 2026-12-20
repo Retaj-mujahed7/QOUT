@@ -1,0 +1,234 @@
+/* This stylesheet styles the home page layout and components */
+.home-page {
+  width: 100%;
+  min-height: 100vh;
+  margin: 0 auto;
+  max-width: 1100px;
+  display: flex;
+  flex-direction: column;
+
+  align-items: stretch; 
+
+  padding: 100px 40px 120px;
+}
+
+
+.home-logo {
+  width: 60%;
+  margin: 0 auto 10px;
+  display: block;
+}
+
+.home-logo:hover {
+  transform: scale(1.05);
+}
+
+
+.regions-title {
+  width: 100%;
+  max-width:1000px;
+  margin: 40px auto -60px;
+
+  font-size: 26px;
+  font-weight: bold;
+  color: white;
+}
+
+
+.regions-title.ltr {
+  text-align: left;
+  padding-left: 10px;
+}
+
+
+.regions-title.rtl {
+  text-align: right;
+  padding-right: 10px;
+}
+
+
+.regions-container {
+  display: flex;
+  gap: 20px;
+
+  width: 100%;
+  max-width: 1100px;
+  margin: 0 auto;
+
+  overflow-x: auto;
+  padding:90px 0 20px;
+}
+
+.regions-container::-webkit-scrollbar {
+  display: none;
+}
+
+
+.region-card {
+  min-width: 320px;
+  height: 340px;
+
+  background: #f8f6f4;
+  border-radius: 20px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: #411723;
+  font-size: 18px;
+  font-weight: 600;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+
+  position: relative;
+  overflow: hidden;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.region-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+
+.card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+
+.footer {
+  width: 100%;
+  margin-top: 60px;
+  padding: 25px 0;
+
+  background: rgba(82, 11, 6, 0.2); /* شفافية */
+  backdrop-filter: blur(2px);
+
+  border-top: 1px solid rgba(255,255,255,0.1);
+}
+
+
+.footer-content {
+  max-width: 1100px;
+  margin: auto;
+  padding: 0 40px;
+
+  display: flex;
+  justify-content: center; 
+  align-items: center;
+
+  color: #f5f5f5;
+}
+
+
+
+html[lang="ar"] .footer-content {
+  flex-direction: row-reverse;
+  text-align: center;
+}
+
+
+.clickable {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clickable:hover {
+  opacity: 0.7;
+  text-decoration: underline;
+}
+
+
+.regions-wrapper {
+  position: relative;
+  width: 100%;
+
+}
+
+
+.slider-controls {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  margin-top: 5px;
+}
+
+
+.slider-controls.en {
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+
+.slider-controls.ar {
+  flex-direction: row-reverse;
+  justify-content: space-between;
+}
+
+
+.slider-controls.en .arrows {
+  order: 1;
+}
+
+.slider-controls.en .dots {
+  order: 2;
+}
+
+.slider-controls.ar .arrows {
+  order: 2;
+}
+
+.slider-controls.ar .dots {
+  order: 1;
+}
+
+
+.arrows {
+  display: flex;
+  gap: 10px;
+}
+
+.arrows button {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+
+  background: rgba(255,255,255,0.8);
+  color: #5b1f2a;
+  font-size: 22px;
+}
+
+.arrows button:hover {
+  background: white;
+}
+
+
+.dots {
+  display: flex;
+  gap: 8px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.4);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.dot.active {
+  background: #df3d3d;
+  transform: scale(1.2);
+}
